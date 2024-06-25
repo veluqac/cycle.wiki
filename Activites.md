@@ -66,6 +66,6 @@ getDocs(appareilsCollection).then((snapshot) => {
 });
 
 En executant ce code voilà ce que notre page affiche.
-
+### Affichage de la page
 ![page qui affiche les donnees](https://github.com/miel-uqac/cycle/blob/main/assets/page_affichage_base_de_donnees_appareils.png)
 
