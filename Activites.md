@@ -7,5 +7,5 @@ Cette page contient les informations sur la consomation d'électricité des appa
 
 ![Description de l'image](cycle/assets/page_affichage_base_de_donnees_appareils.png)
 
-
+![page qui affiche les donnees](https://github.com/miel-uqac/cycle/blob/main/assets/page_affichage_base_de_donnees_appareils.png)
 
