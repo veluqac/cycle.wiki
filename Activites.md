@@ -19,6 +19,7 @@ Chaque image stocké dans le storage de firebase contient un nom, une taille, un
 
 ### Recuperation des donnees de la base de donnees
 Pour récupérer et afficher nos données sur notre page nous utilisont le code suivant : 
+
 // Sélectionne l'élément HTML avec l'ID 'appareilsContainer' où les informations seront affichées
 const appareilsContainer = document.getElementById('appareilsContainer');
 
