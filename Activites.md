@@ -7,6 +7,9 @@ Pour ce projet, j'ai choisi d'utiliser firebase pour stocker les données. Dans 
 
 ![base de donnees firebase firestore](https://github.com/miel-uqac/cycle/blob/main/assets/Base_de_donn%C3%A9es_appareils.png)
 
+### Le stockage des images
+Les images représentant les appareils électronique qui sont dans la base de données firebase firestore sont stockées dans le storage de firebase. 
+![stockage des image dans firebase](https://github.com/miel-uqac/cycle/blob/main/assets/stockage_images_appareils.png)
+
 ![page qui affiche les donnees](https://github.com/miel-uqac/cycle/blob/main/assets/page_affichage_base_de_donnees_appareils.png)
 
-![stockage des image dans firebase](https://github.com/miel-uqac/cycle/blob/main/assets/stockage_images_appareils.png)
