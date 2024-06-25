@@ -64,8 +64,8 @@ getDocs(appareilsCollection).then((snapshot) => {
     // Affiche un message d'erreur dans la console en cas d'échec de la requête
     console.log("Erreur:", error);
 });
-
+'''
 En executant ce code voilà ce que notre page affiche.
-### Affichage de la page
+
 ![page qui affiche les donnees](https://github.com/miel-uqac/cycle/blob/main/assets/page_affichage_base_de_donnees_appareils.png)
 
