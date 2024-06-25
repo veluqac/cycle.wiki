@@ -1,5 +1,6 @@
 # La Page activité
-Cette page contient les informations sur la consomation d'électricité des appareils. Les informations sont stockées dans une base de données firebase firestore. Et les images les aux objet sont stockés dans le storage de firebase est le lien de l'image est dans la base de données pour pouvoir l'afficher sur la page lorsqu'on appele la base de données.
+
+Cette page fournit des informations sur la consommation d'électricité des appareils. Les données sont enregistrées dans une base de données Firebase Firestore. Les images associées aux objets sont stockées dans le stockage de Firebase, et les liens vers ces images sont conservés dans la base de données pour permettre leur affichage sur la page lors des requêtes à la base de données.
 
 
 ### La base de données firebase firestore
@@ -9,7 +10,12 @@ Pour ce projet, j'ai choisi d'utiliser firebase pour stocker les données. Dans 
 
 ### Le stockage des images
 Les images représentant les appareils électronique qui sont dans la base de données firebase firestore sont stockées dans le storage de firebase. 
+
 ![stockage des image dans firebase](https://github.com/miel-uqac/cycle/blob/main/assets/stockage_images_appareils.png)
+
+Chaque image stocké dans le storage de firebase contient un nom, une taille, un type, une date de création, une date de mise à jour, un emplacement du stockage et un jeton d'accès. Pour accéder à notre image dans notre page via notre base de données firebase firestore, nous avons besoin du lien de stockage. C'est lui que nous allons stocker dans notre base de données.
+
+![une image dans le storage](https://github.com/miel-uqac/cycle/blob/main/assets/image_dans_le_storage.png)
 
 ![page qui affiche les donnees](https://github.com/miel-uqac/cycle/blob/main/assets/page_affichage_base_de_donnees_appareils.png)
 
