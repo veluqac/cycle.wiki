@@ -5,7 +5,7 @@ Cette page contient les informations sur la consomation d'électricité des appa
 
 ![Description de l'image](/assets/Base_de_donnees_appareils.png)
 
-![Description de l'image](/assets/page_affichage_base_de_donnees_appareils.png)
+![Description de l'image](assets/page_affichage_base_de_donnees_appareils.png)
 
 
 
