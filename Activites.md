@@ -4,7 +4,7 @@ Cette page fournit des informations sur la consommation d'électricité des appa
 
 
 ### La base de données firebase firestore
-Pour ce projet, j'ai choisi d'utiliser firebase pour stocker les données. Dans le cdre de cette page, nous avons besoin d'afficher le nom de l'appareil électronique, sa consomation d'énergie en kWh, la durée d'utilisation de l'objet que ça représente et son image. Cependant l'image n'est pas stocké dans la base de données firestore firebase mais seulement sont lien.
+Pour ce projet, j'ai choisi d'utiliser firebase pour stocker les données. Dans le cadre de cette page, nous avons besoin d'afficher le nom de l'appareil électronique, sa consomation d'énergie en kWh, la durée d'utilisation de l'objet que ça représente et son image. Cependant l'image n'est pas stocké dans la base de données firestore firebase mais seulement sont lien.
 
 ![base de donnees firebase firestore](https://github.com/miel-uqac/cycle/blob/main/assets/Base_de_donn%C3%A9es_appareils.png)
 
