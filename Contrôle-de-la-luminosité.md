@@ -15,8 +15,13 @@ Ainsi, pour que les élèves puissent suivre les différents slides d'un cours p
 ## Ampoules connectées
 
 Dans un premier temps, il nous a fallu chercher et trouver des ampoules connectées adaptées à notre cadre de recherche. Nous voulons pouvoir interagir avec elles en tout liberté et sans la contrainte d'une interface (appareil mobile ou télécommande) fournie avec.
+Il fallait alors que nous puissions interagir avec une carte Arduino ou une Raspberry PI.
+Au fil de nos recherches, nous avons pu trouver de façon non exhaustive une liste d'ampoules connectées "interfacées" et non "interfacées".
 
 ### Ampoules connectées "interfacées"
 
-Au fil de nos recherches, nous avons pu
+En voici une liste non exhaustive : Ampoule Wiz, Ampoule Ikea TRÅDFRI, TP link Tapo L530E, Xiaomi Yeelight 1S...
+Toutes ces ampoules sont plus difficiles à manipuler et exploiter en raison du fait qu'elles soient relier à des interfaces sécurisées, qui ne laissent pas vraiment de possibilité de modulation ou de modification.
+
+
 
