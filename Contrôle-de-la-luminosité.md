@@ -30,4 +30,4 @@ Toutes ces ampoules sont plus difficiles à manipuler et exploiter en raison du 
 
 Pour le moment, l'ampoule qui nous offre le plus de liberté d'action avec une API documentée mise à disposition en ligne est la Philips Hue White and Color.
 
- 
+ ![AmpouleLib](https://github.com/miel-uqac/cycle/blob/main/assets/luminosityimages/Phillips.png)
