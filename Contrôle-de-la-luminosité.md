@@ -42,7 +42,7 @@ Avec **Arduino** :
 
 -> Pour avoir un exemple de contrôle : [Philips Hue Control from Arduino | hue-control (tigoe.github.io)](https://tigoe.github.io/hue-control/ArduinoExamples/)
 
-Avec RaspberryPi : 
+Avec **RaspberryPi** : 
 
 -> On peut s'inscrire en tant que développeur pour accéder à la documentation de l’API. ( [Raspberry Pi: How to control lights at home? (Philips Hue) – RaspberryTips](https://raspberrytips.com/control-lights-raspberry-pi/) )
 
