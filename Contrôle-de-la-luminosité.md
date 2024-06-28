@@ -34,10 +34,18 @@ Pour le moment, l'ampoule qui nous offre le plus de liberté d'action avec une A
 
 Voici quelques conseils pour pouvoir commencer à manipuler cette ampoule : 
 
-Avec Arduino : 
+Avec **Arduino** : 
 
 -> On peut s'inscrire en tant que développeur pour accéder à la documentation de l’API. On peut interagir avec l'ampoule avec des requêtes JSON. ( [How to Control Philips Hue Lights from an Arduino (and Add a Motion Sensor) (makeuseof.com)](https://www.makeuseof.com/tag/control-philips-hue-lights-arduino-and-motion-sensor/) )
 
 -> Il faut utiliser la biblio hueDino pour des appareils connectés via WiFi101.
 
 -> Pour avoir un exemple de contrôle : [Philips Hue Control from Arduino | hue-control (tigoe.github.io)](https://tigoe.github.io/hue-control/ArduinoExamples/)
+
+Avec RaspberryPi : 
+
+-> On peut s'inscrire en tant que développeur pour accéder à la documentation de l’API. ( [Raspberry Pi: How to control lights at home? (Philips Hue) – RaspberryTips](https://raspberrytips.com/control-lights-raspberry-pi/) )
+
+-> Pour avoir un exemple ( [Programmer les Ampoules Connectées en Python (Philips Hue) – RaspberryTips](https://raspberrytips.fr/philips-hue-raspberry-pi/) ) 
+
+-> Voici une autre méthode d'utilisation ( [Running DiyHue on the Raspberry Pi - Pi My Life Up](https://pimylifeup.com/raspberry-pi-diyhue/) )
