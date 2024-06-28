@@ -53,3 +53,9 @@ Voici quelques conseils pour pouvoir commencer à manipuler cette ampoule :
 -> Pour avoir un exemple ( [Programmer les Ampoules Connectées en Python (Philips Hue) – RaspberryTips](https://raspberrytips.fr/philips-hue-raspberry-pi/) ) 
 
 -> Voici une autre méthode d'utilisation ( [Running DiyHue on the Raspberry Pi - Pi My Life Up](https://pimylifeup.com/raspberry-pi-diyhue/) )
+
+
+## Vidéoprojecteur
+
+Dans le cadre de notre recherche, nous nous sommes d'abord intéressé au contrôle de la luminosité d'écran (étant connectable par HDMI comme le vidéoprojecteur). 
+Nous utilisons comme langage de programmation **Python** et comme système d'exploitation **Windows 11**.
