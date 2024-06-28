@@ -30,4 +30,12 @@ Toutes ces ampoules sont plus difficiles à manipuler et exploiter en raison du 
 
 Pour le moment, l'ampoule qui nous offre le plus de liberté d'action avec une API documentée mise à disposition en ligne est la Philips Hue White and Color.
 
- ![AmpouleLib](https://github.com/miel-uqac/cycle/blob/main/assets/luminosityimages/Phillips.png)
+![AmpouleLib](https://github.com/miel-uqac/cycle/blob/main/assets/luminosityimages/Phillips.png)
+
+Voici quelques conseils pour pouvoir commencer à manipuler cette ampoule : 
+
+> Avec Arduino : 
+
+> -> s'inscrire en tant que dev pour accéder à la doc de l’API. On peut interagir avec des requêtes JSON. ( [How to Control Philips Hue Lights from an Arduino (and Add a Motion Sensor) (makeuseof.com)](https://www.makeuseof.com/tag/control-philips-hue-lights-arduino-and-motion-sensor/) )
+> -> biblio hueDino pour appareils connectés via WiFi101
+> -> exemple de controles : [Philips Hue Control from Arduino | hue-control (tigoe.github.io)](https://tigoe.github.io/hue-control/ArduinoExamples/)
