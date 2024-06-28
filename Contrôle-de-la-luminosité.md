@@ -21,6 +21,9 @@ Au fil de nos recherches, nous avons pu trouver de façon non exhaustive une lis
 ### Ampoules connectées "interfacées"
 
 En voici une liste non exhaustive : Ampoule Wiz, Ampoule Ikea TRÅDFRI, TP link Tapo L530E, Xiaomi Yeelight 1S...
+
+![AmpouleInter](https://github.com/miel-uqac/cycle/blob/main/assets/luminosityimages/Ampoules%20inter.png)
+
 Toutes ces ampoules sont plus difficiles à manipuler et exploiter en raison du fait qu'elles soient relier à des interfaces sécurisées, qui ne laissent pas vraiment de possibilité de modulation ou de modification.
 
 
