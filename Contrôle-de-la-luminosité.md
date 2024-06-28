@@ -26,5 +26,8 @@ En voici une liste non exhaustive : Ampoule Wiz, Ampoule Ikea TRÅDFRI, TP link 
 
 Toutes ces ampoules sont plus difficiles à manipuler et exploiter en raison du fait qu'elles soient relier à des interfaces sécurisées, qui ne laissent pas vraiment de possibilité de modulation ou de modification.
 
+### Ampoules connectées "modulables"
 
+Pour le moment, l'ampoule qui nous offre le plus de liberté d'action avec une API documentée mise à disposition en ligne est la Philips Hue White and Color.
 
+ 
