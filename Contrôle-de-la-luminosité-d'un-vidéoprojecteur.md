@@ -21,7 +21,18 @@ Nous utilisons comme langage de programmation **Python** et comme système d'exp
 Il est requis de disposer du gestionnaire de paquets Python PIP et d'installer la librairie screen_brightness_control à l'aide de la commande suivante : 
 
 ```python
-
 pip install screen_brightness_control
-
 ```
+
+Posons tout d'abord comme paramètre d'entrée **brightness**. Il s'agit de la valeur de la luminosité qui doit être imposé à l'écran / au vidéoprojecteur. 
+Le but final de cette valeur est d'être reliée à la production moyenne d'électricité d'un utilisateur du VELUQAC afin de pouvoir faire varier la luminosité des appareils.
+
+On pose au préalable **X** la production moyenne d'électricité et **C** un coefficient à déterminer. **C** doit nous servir à poser la valeur de sortie de **brightness** entre 0 et 100 pour qu'elle puisse entre exploitable par notre fonction.
+
+Voici donc à quoi devrait ressembler **brightness** avant de rentrer dans notre fonction de contrôle : 
+
+```python
+brightness = X*C;
+```
+
+On pourrait également imaginer 
