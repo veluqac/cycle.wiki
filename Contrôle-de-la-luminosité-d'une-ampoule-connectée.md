@@ -24,6 +24,14 @@ Au fil de nos recherches, nous avons pu trouver de façon non exhaustive une lis
 
 En voici une liste non exhaustive : Ampoule Wiz, Ampoule Ikea TRÅDFRI, TP link Tapo L530E, Xiaomi Yeelight 1S...
 
+* L'ampoule Wiz se contrôle avec l'application dédié **Wiz** disponible sur iOS ou Android.
+
+* L'ampoule Ikea TRÅDFRI utilise le protocole Zigbee et nécessitent la passerelle IKEA TRÅDFRI. Elle se contrôle avec l'application mobile IKEA Home smart.
+
+* L'ampoule TP link Tapo L530E peut se contrôler avec des assistants vocaux comme Amazon Alexa ou Google Assistant mais aussi avec l'application **Tapo**.
+
+* L'ampoule Xiaomi Yeelight 1S peut se contrôle avec des assistants vocaux comme Amazon Alexa ou Google Assistant mais aussi avec l'application **Yeelight**.
+
 ![AmpouleInter](https://github.com/miel-uqac/cycle/blob/main/assets/luminosityimages/Ampoules%20inter.png)
 
 Toutes ces ampoules sont plus difficiles à manipuler et exploiter en raison du fait qu'elles soient relier à des interfaces sécurisées, qui ne laissent pas vraiment de possibilité de modulation ou de modification.
