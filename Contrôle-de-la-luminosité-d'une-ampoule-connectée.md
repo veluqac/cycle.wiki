@@ -34,6 +34,17 @@ Toutes ces ampoules sont plus difficiles à manipuler et exploiter en raison du 
 
 Pour le moment, l'ampoule qui nous offre le plus de liberté d'action avec une API documentée mise à disposition en ligne est la Philips Hue White and Color.
 
+Elle présente les caractéristiques suivantes : 
+
+* Type d’ampoule: LED
+* Culot: E27 (format standard)
+* Luminosité mesurée: 126,9 lux
+* Consommation mesurée: 7,7 W
+* Technologie: Connexion Wi-Fi et ZigBee
+* Couleurs: 16 millions de couleurs
+* Température de fonctionnement: 0°C à 40°C
+* Durée de vie: Jusqu’à 25 000 heures
+
 ![AmpouleLib](https://github.com/miel-uqac/cycle/blob/main/assets/luminosityimages/Phillips.png)
 
 ***
