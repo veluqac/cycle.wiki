@@ -24,10 +24,9 @@ Il est requis de disposer du gestionnaire de paquets Python PIP et d'installer l
 pip install screen_brightness_control
 ```
 
-Posons tout d'abord comme paramètre d'entrée **brightness**. Il s'agit de la valeur de la luminosité qui doit être imposé à l'écran / au vidéoprojecteur. 
-Le but final de cette valeur est d'être reliée à la production moyenne d'électricité d'un utilisateur du VELUQAC afin de pouvoir faire varier la luminosité des appareils.
+* Posons tout d'abord comme paramètre d'entrée **brightness**. Il s'agit de la valeur de la luminosité qui doit être imposé à l'écran / au vidéoprojecteur. Le but final de cette valeur est d'être reliée à la production moyenne d'électricité d'un utilisateur du VELUQAC afin de pouvoir faire varier la luminosité des appareils.
 
-On pose au préalable **X** la production moyenne d'électricité et **C** un coefficient à déterminer. **C** doit nous servir à poser la valeur de sortie de **brightness** entre 0 et 100 pour qu'elle puisse entre exploitable par notre fonction.
+* On pose au préalable **X** la production moyenne d'électricité et **C** un coefficient à déterminer. **C** doit nous servir à poser la valeur de sortie de **brightness** entre 0 et 100 pour qu'elle puisse entre exploitable par notre fonction.
 
 Voici donc à quoi devrait ressembler **brightness** avant de rentrer dans notre fonction de contrôle : 
 
@@ -35,4 +34,5 @@ Voici donc à quoi devrait ressembler **brightness** avant de rentrer dans notre
 brightness = X*C;
 ```
 
-On pourrait également imaginer 
+* On pourrait également imaginer un coefficient modulable (entre 0 et 1) en fonction d'une difficultée que sélectionnerait l'utilisateur du VELUQAC.
+Cela pourrait un challenge intéressant pour les plus sportifs, leur demandant de fournir plus d'effort à un rythme régulier pour continuer à avoir une luminosité correcte.
