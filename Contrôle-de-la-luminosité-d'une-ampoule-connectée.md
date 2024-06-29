@@ -26,7 +26,7 @@ En voici une liste non exhaustive : Ampoule Wiz, Ampoule Ikea TRÅDFRI, TP link 
 
 * L'ampoule Wiz se contrôle avec l'application dédié **Wiz** disponible sur iOS ou Android.
 
-* L'ampoule Ikea TRÅDFRI utilise le protocole Zigbee et nécessitent la passerelle IKEA TRÅDFRI. Elle se contrôle avec l'application mobile IKEA Home smart.
+* L'ampoule Ikea TRÅDFRI utilise le protocole Zigbee et nécessitent la passerelle IKEA TRÅDFRI. Elle se contrôle avec l'application mobile **IKEA Home smart**.
 
 * L'ampoule TP link Tapo L530E peut se contrôler avec des assistants vocaux comme Amazon Alexa ou Google Assistant mais aussi avec l'application **Tapo**.
 
