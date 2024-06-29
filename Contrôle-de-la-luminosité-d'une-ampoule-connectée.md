@@ -36,6 +36,8 @@ Pour le moment, l'ampoule qui nous offre le plus de liberté d'action avec une A
 
 ![AmpouleLib](https://github.com/miel-uqac/cycle/blob/main/assets/luminosityimages/Phillips.png)
 
+***
+
 Voici quelques conseils pour pouvoir commencer à manipuler cette ampoule : 
 
 * Avec **Arduino** : 
@@ -89,13 +91,24 @@ void decreaseBrightness(int bulbId) {
 
   Serial.println("Response: " + response);
 }
-
-
 ```
+***
+
 
 * Avec **RaspberryPi** : 
 
 -> On peut s'inscrire en tant que développeur pour accéder à la documentation de l’API. ( [Raspberry Pi: How to control lights at home? (Philips Hue) – RaspberryTips](https://raspberrytips.com/control-lights-raspberry-pi/) )
+
+-> Il faut s'assure que la Raspberry Pi est configurée et connectée au réseau Wi-Fi.
+
+-> Il faut installez la bibliothèque Python phue pour communiquer avec le pont Hue. On peut l'installer avec la commande :
+ 
+```python
+pip install phue
+```
+
+Trouvez l’adresse IP de votre pont Hue (également appelé Hue Bridge). Vous pouvez utiliser des outils comme IP Scanner ou le ping sur “philips-hue.home” pour trouver l’adresse1.
+
 
 -> Pour avoir un exemple ( [Programmer les Ampoules Connectées en Python (Philips Hue) – RaspberryTips](https://raspberrytips.fr/philips-hue-raspberry-pi/) ) 
 
