@@ -42,7 +42,7 @@ Voici quelques conseils pour pouvoir commencer à manipuler cette ampoule :
 
 * Avec **Arduino** : 
 
--> On peut s'inscrire en tant que développeur pour accéder à la documentation de l’API. ( [How to Control Philips Hue Lights from an Arduino (and Add a Motion Sensor) (makeuseof.com)](https://www.makeuseof.com/tag/control-philips-hue-lights-arduino-and-motion-sensor/) 
+-> On peut s'inscrire en tant que développeur pour accéder à la documentation de l’API. [How to Control Philips Hue Lights from an Arduino (and Add a Motion Sensor) (makeuseof.com)](https://www.makeuseof.com/tag/control-philips-hue-lights-arduino-and-motion-sensor/) 
 
 ->  Il faut trouver l’adresse IP du pont Hue de l'ampoule (également appelé Hue Bridge). On peut aussi utiliser des outils comme IP Scanner ou le ping sur “philips-hue.home” pour trouver l’adresse1.
 
@@ -53,13 +53,12 @@ Voici quelques conseils pour pouvoir commencer à manipuler cette ampoule :
 Voici également un exemple de code Arduino pour contrôler la luminosité d'une ampoule Philips Hue : 
 
 ```arduino
-
 #include <WiFi101.h>
 #include <ArduinoJson.h>
 
 const char* ssid = "Votre_SSID";
 const char* password = "Votre_Mot_de_passe";
-const char* hueBridgeIP = "192.168.1.216"; // Remplacez par l'adresse IP de votre pont Hue
+const char* hueBridgeIP = "192.168.1.216"; // Remplacez par l'adresse IP du pont Hue
 
 void setup() {
   Serial.begin(9600);
@@ -72,10 +71,9 @@ void setup() {
 
 void loop() {
   // Diminuer l'intensité lumineuse de l'ampoule
-  decreaseBrightness(1); // Remplacez par l'ID de votre ampoule
-  delay(5000); // Attendez 5 secondes avant de réduire davantage
+  decreaseBrightness(1); // Remplacez par l'ID de l'ampoule
+  delay(5000); // Attendez 5 secondes avant de réduire d'avantage
 
-  // Autres actions ici...
 }
 
 void decreaseBrightness(int bulbId) {
@@ -107,11 +105,49 @@ void decreaseBrightness(int bulbId) {
 pip install phue
 ```
 
-Trouvez l’adresse IP de votre pont Hue (également appelé Hue Bridge). Vous pouvez utiliser des outils comme IP Scanner ou le ping sur “philips-hue.home” pour trouver l’adresse1.
-
+-> Il faut trouver l’adresse IP du pont Hue de l'ampoule (également appelé Hue Bridge). On peut utiliser des outils comme IP Scanner ou le ping sur “philips-hue.home” pour trouver l’adresse1.
 
 -> Pour avoir un exemple ( [Programmer les Ampoules Connectées en Python (Philips Hue) – RaspberryTips](https://raspberrytips.fr/philips-hue-raspberry-pi/) ) 
 
 -> Voici une autre méthode d'utilisation ( [Running DiyHue on the Raspberry Pi - Pi My Life Up](https://pimylifeup.com/raspberry-pi-diyhue/) )
 
+Voici également un exemple de code pyhton pour Raspberry Pi tournant sous Linux : 
 
+```python
+from phue import Bridge
+
+# Remplacez par l'adresse IP de votre pont Hue
+bridge_ip = "192.168.1.216"
+
+# Créez une instance de la classe Bridge
+b = Bridge(bridge_ip)
+
+# Connectez-vous au pont (appuyez sur le bouton de jumelage sur le pont)
+b.connect()
+
+# Récupérez toutes les ampoules connectées
+lights = b.lights
+
+# Réduisez l'intensité lumineuse de toutes les ampoules
+for light in lights:
+    light.brightness = 100  # Réglez la valeur de 1 à 254
+
+print("Intensité lumineuse réduite !")
+
+
+
+-contrôle de la luminosité de l’écran pour linux avec python : 
+def set_brightness_linux(brightness):
+    try:
+        subprocess.run(["xrandr", "--output", "eDP-1", "--brightness", str(brightness / 100)])
+        print(f"La luminosité de l'écran est réglée à {brightness}% (Linux)")
+    except Exception as e:
+        print(f"Erreur lors du réglage de la luminosité (Linux) : {e}")
+
+# Définissez le niveau de luminosité souhaité (0-100)
+brightness_level = 50
+set_brightness_linux(brightness_level)
+
+-commande : 
+xrandr --output [nom-du-moniteur] --brightness [niveau-de-luminosité]
+```
