@@ -50,7 +50,7 @@ Voici quelques conseils pour pouvoir commencer à manipuler cette ampoule :
 
 -> Pour avoir un exemple de contrôle : [Philips Hue Control from Arduino | hue-control (tigoe.github.io)](https://tigoe.github.io/hue-control/ArduinoExamples/)
 
-Voici également un exemple de code Arduino pour contrôler la luminosité d'une ampoule Philips Hue : 
+Voici également un exemple de code **Arduino** pour contrôler la luminosité d'une ampoule Philips Hue : 
 
 ```arduino
 #include <WiFi101.h>
@@ -111,7 +111,7 @@ pip install phue
 
 -> Voici une autre méthode d'utilisation ( [Running DiyHue on the Raspberry Pi - Pi My Life Up](https://pimylifeup.com/raspberry-pi-diyhue/) )
 
-Voici également un exemple de code pyhton pour Raspberry Pi tournant sous Linux : 
+Voici également un exemple de code pyhton pour **Raspberry Pi** tournant sous **Linux** pour contrôler la luminosité d'une ampoule Philips Hue : 
 
 ```python
 from phue import Bridge
