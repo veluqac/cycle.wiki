@@ -18,7 +18,7 @@ Dans le cadre de notre recherche, nous nous sommes d'abord intéressé au contr�
 Il s'agit ici de manipuler la luminosité de différents écrans par le code.
 
 Nous utilisons comme langage de programmation **Python** et comme système d'exploitation **Windows 11**.
-Il est requis de disposer du gestionnaire de paquets Python PIP et d'installer la librairie screen_brightness_control à l'aide de la commande suivante : 
+Il est requis de disposer du gestionnaire de paquets Python PIP et d'installer la librairie **screen_brightness_control** à l'aide de la commande suivante : 
 
 ```python
 pip install screen_brightness_control
