@@ -34,5 +34,9 @@ Voici donc à quoi devrait ressembler **brightness** avant de rentrer dans notre
 brightness = X*C;
 ```
 
-* On pourrait également imaginer un coefficient modulable (entre 0 et 1) en fonction d'une difficultée que sélectionnerait l'utilisateur du VELUQAC.
+* On pourrait également imaginer un coefficient modulable (entre 0 et 1) en fonction d'une difficulté que sélectionnerait l'utilisateur du VELUQAC.
 Cela pourrait un challenge intéressant pour les plus sportifs, leur demandant de fournir plus d'effort à un rythme régulier pour continuer à avoir une luminosité correcte.
+
+### Code
+
+Cette partie est dédiée à l'explication du code https://github.com/miel-uqac/cycle/blob/main/Luminositycontrol.py
