@@ -47,3 +47,5 @@ On y définie 2 fonctions :
 
 * **list_monitors()**, qui liste les moniteurs disponibles et renvoie une liste de noms de moniteurs.
 * **set_brightness(brightness, display=None)**, qui règle la luminosité de l’écran spécifié (ou de l’écran principal s’il n’est pas spécifié).
+
+Pour changer la luminosité des différents écrans, il suffit de changer les valeurs inscrites dans la boucle **if __name__ == '__main__':**.
