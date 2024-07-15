@@ -12,7 +12,7 @@ cd cycle
 npm install
 
 # Installez Firebase.
- npm install -g firebase-tools
+npm install -g firebase-tools
 
 # Se connecter à Firebase
 firebase login
