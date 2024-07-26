@@ -10,3 +10,5 @@ Lors de l'inscription l'utilisateur doit se connecter en entrant son courriel, s
 Une fois inscrit les données de l'utilisateur son stocké dans la base de données firebase.
 
 ![](https://github.com/veluqac/cycle/blob/main/assets/inscription.png)
+
+# mot de passe oublié
