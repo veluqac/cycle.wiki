@@ -12,3 +12,5 @@ Une fois inscrit les données de l'utilisateur son stocké dans la base de donn�
 ![](https://github.com/veluqac/cycle/blob/main/assets/inscription.png)
 
 # mot de passe oublié
+
+![](https://github.com/veluqac/cycle/blob/main/assets/mot_de_passe_oublie.png)
