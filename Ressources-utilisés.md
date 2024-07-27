@@ -7,8 +7,6 @@
 
 [firebase. auth. Auth](https://firebase.google.com/docs/reference/js/v8/firebase.auth.Auth)
 
-[Déployer un site Web sur Firebase et l'utiliser gratuitement : un guide](firebase. auth. Auth)
-
 [Qu'est ce que Firebase](https://www.youtube.com/watch?v=Pt1_S1sDPoY&list=PLT2KSPhMMiqp0jwqSCKaOjJHjl8ZFS2tI&index=4)
 
 [Configuration de Firebase](https://www.youtube.com/watch?v=Pt1_S1sDPoY&list=PLT2KSPhMMiqp0jwqSCKaOjJHjl8ZFS2tI&index=2)
