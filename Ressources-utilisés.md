@@ -1,4 +1,4 @@
-# Ressource sur l'uilisation de firebase
+# Ressource sur l'utilisation de firebase
 [Configurer le comportement d'hébergement](https://firebase.google.com/docs/hosting/full-config?hl=fr)
 
 [Commencez avec l'hébergement Firebase](https://firebase.google.com/docs/hosting/quickstart?hl=fr)
