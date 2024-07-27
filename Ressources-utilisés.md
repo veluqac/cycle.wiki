@@ -1,5 +1,17 @@
 # Ressource sur l'uilisation de firebase
+[Configurer le comportement d'hébergement](https://firebase.google.com/docs/hosting/full-config?hl=fr)
 
+[Commencez avec l'hébergement Firebase](https://firebase.google.com/docs/hosting/quickstart?hl=fr)
+
+[Qu'est ce que Firebase](https://www.youtube.com/watch?v=Pt1_S1sDPoY&list=PLT2KSPhMMiqp0jwqSCKaOjJHjl8ZFS2tI&index=4)
+
+[Configuration de Firebase](https://www.youtube.com/watch?v=Pt1_S1sDPoY&list=PLT2KSPhMMiqp0jwqSCKaOjJHjl8ZFS2tI&index=2)
+
+[Firestore CRUD](https://www.youtube.com/watch?v=EgqXbIZFCUs&list=PLT2KSPhMMiqp0jwqSCKaOjJHjl8ZFS2tI&index=3)
+
+[Effectuer les requêtes simple et composees dans Firestore](https://www.youtube.com/watch?v=n6HSYh132WU&list=PLT2KSPhMMiqp0jwqSCKaOjJHjl8ZFS2tI&index=4)
+
+[Firebase Aythentification ](https://www.youtube.com/watch?v=ic_T8eDYNuQ&list=PLT2KSPhMMiqp0jwqSCKaOjJHjl8ZFS2tI&index=5)
 
 # Ressource sur l'écologie
 [Ressources et Consommation](https://fr.wikipedia.org/wiki/Ressources_et_consommation_%C3%A9nerg%C3%A9tiques_mondiales)
