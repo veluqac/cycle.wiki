@@ -28,6 +28,7 @@
 
 [la consommation d'énergie au Canada](https://www.lapresse.ca/actualites/environnement/2021-10-14/consommation-d-energie/le-canada-parmi-les-cancres-de-la-planete.php)
 
+# La consomation d'énergie des produits
 [Électricité : ces appareils qui consomment le plus chez vous](https://www.lefigaro.fr/conso/electricite-ces-appareils-qui-consomment-le-plus-chez-vous-20220918)
 
 [La consommation électrique des appareils domestiques](https://www.lesnumeriques.com/electromenager/consommation-electrique-appareils-domestiques-a1538.html)
