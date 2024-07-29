@@ -97,3 +97,4 @@ Difficulté à collaborer efficacement avec d'autres développeurs.
 Utiliser un système de contrôle de version comme Git. Assurer des pratiques de branchement claires (comme Git Flow) et des commits fréquents avec des messages descriptifs.
 
 # Conclusion
+En mettant en œuvre ces bonnes pratiques, permettra d’améliorer significativement la sécurité et la maintenabilité du projet VELUQAC, assurant ainsi sa robustesse, sa facilité d’évolution et sa fiabilité sur le long terme. 
