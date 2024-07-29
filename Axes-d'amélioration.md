@@ -50,5 +50,50 @@ Le site peut être vulnérable à des attaques telles que l'injection SQL, où d
 * Amélioration :
 
 Valider toutes les données côté serveur. Toujours valider et assainir les données avant de les traiter pour prévenir les attaques par injection et autres vulnérabilités liées aux données.
+La maintenabilité est une qualité essentielle pour un projet de développement logiciel. Elle permet de faciliter la gestion, l'évolution et la correction de l'application au fil du temps. Voici quelques axes d'amélioration pour renforcer la maintenabilité de votre projet.
+
+## Maintenabilité : 
+### Documentation
+Problème actuel : Manque de documentation détaillée pour le projet et le code.
+
+* Risque :
+
+Difficulté pour les nouveaux développeurs à comprendre le fonctionnement du projet.
+Risque accru de mauvaises implémentations et de bugs.
+
+* Amélioration :
+
+Créer une documentation complète. Inclure des explications sur la structure du projet, les dépendances, les instructions d'installation et de déploiement, ainsi que des commentaires dans le code pour expliquer les fonctions et les logiques complexes.
+### Gestion des dépendances
+Problème actuel : Les dépendances peuvent ne pas être bien gérées ou mises à jour régulièrement.
+
+* Risque :
+
+Risque de conflits de versions et de bugs introduits par des dépendances obsolètes ou incompatibles.
+Problèmes de sécurité liés à des dépendances vulnérables.
+* Amélioration :
+
+Utiliser un gestionnaire de paquets comme npm. Assurer que toutes les dépendances sont listées dans un fichier de configuration (comme package.json).
+Mettre à jour régulièrement les dépendances.
+### Tests automatisés
+Problème actuel : absence de tests automatisés pour vérifier le bon fonctionnement du code.
+
+* Risque :
+
+Difficulté à identifier les régressions et les bugs introduits lors des modifications du code.
+Temps accru pour les tests manuels.
+* Amélioration :
+
+Implémenter des tests automatisés. 
+### Contrôle de version
+Problème actuel : Utilisation limitée ou non optimale d'un système de contrôle de version.
+
+* Risque :
+
+Risque de perte de code ou de modifications non documentées.
+Difficulté à collaborer efficacement avec d'autres développeurs.
+* Amélioration :
+
+Utiliser un système de contrôle de version comme Git. Assurer des pratiques de branchement claires (comme Git Flow) et des commits fréquents avec des messages descriptifs.
 
 # Conclusion
