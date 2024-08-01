@@ -96,5 +96,14 @@ Difficulté à collaborer efficacement avec d'autres développeurs.
 
 Utiliser un système de contrôle de version comme Git. Assurer des pratiques de branchement claires (comme Git Flow) et des commits fréquents avec des messages descriptifs.
 
+### Élimination de l'utilisation de la clé Firebase pour l'ajout de données
+Problème actuel : Utilisation de la clé Firebase pour ajouter des données dans la base de données.
+
+* Risque : 
+L'utilisation directe de la clé Firebase dans le code expose le projet à des risques de sécurité élevés, tels que l'accès non autorisé à la base de données. Si la clé est compromise, des attaquants pourraient potentiellement accéder, modifier ou supprimer des données sensibles.
+
+* Amélioration : 
+Remplacer l'utilisation de la clé Firebase par des mécanismes d'authentification plus sécurisés, comme l'utilisation de Firebase Authentication avec des règles de sécurité Firestore bien définies. Cela garantit que seules les requêtes authentifiées et autorisées peuvent ajouter ou modifier des données dans la base de données.
+
 # Conclusion
 En mettant en œuvre ces bonnes pratiques, permettra d’améliorer significativement la sécurité et la maintenabilité du projet VELUQAC, assurant ainsi sa robustesse, sa facilité d’évolution et sa fiabilité sur le long terme. 
