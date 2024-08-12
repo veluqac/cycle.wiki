@@ -9,11 +9,11 @@ Pour ce projet, j'ai choisi d'utiliser FireBase pour stocker les données. Dans 
 ![base de donnees firebase firestore](https://github.com/miel-uqac/cycle/blob/main/assets/Base_de_donn%C3%A9es_appareils.png)
 
 ### Le stockage des images
-Les images représentant les appareils électroniques qui sont dans la base de données Firebase Firestore sont stockées dans le storage de Firebase.
+Les images représentant les appareils électroniques qui sont dans la base de données Firebase Firestore sont stockées dans le Storage de Firebase.
 
 ![stockage des image dans firebase](https://github.com/miel-uqac/cycle/blob/main/assets/stockage_images_appareils.png)
 
-Chaque image stockée dans le storage de Firebase contient un nom, une taille, un type, une date de création, une date de mise à jour, un emplacement du stockage et un jeton d'accès. Pour accéder à notre image dans notre page via notre base de données Firebase Firestore, nous avons besoin du lien de stockage. C'est lui qui sera stocké dans notre base de données.
+Chaque image stockée dans le Storage de Firebase contient un nom, une taille, un type, une date de création, une date de mise à jour, un emplacement du stockage et un jeton d'accès. Pour accéder à notre image dans notre page via notre base de données Firebase Firestore, nous avons besoin du lien de stockage. C'est lui qui sera stocké dans notre base de données.
 
 ![une image dans le storage](https://github.com/miel-uqac/cycle/blob/main/assets/image_dans_le_storage.png)
 
