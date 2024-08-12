@@ -1,5 +1,5 @@
 # Introduction
-Dans le cadre de l'optimisation et du développement continu de notre projet, il est essentiel d'identifier et d'analyser les axes d'amélioration potentiels. Cette démarche permet de renforcer l'efficacité et la qualité de notre travail. Dans cette section, nous explorerons les différents domaines susceptibles de bénéficier d'améliorations.
+Dans le cadre de l'optimisation et du développement continu de notre projet, il est essentiel d'identifier et d'analyser les axes d'amélioration potentiels. Cette démarche permet de renforcer l'efficacité et la qualité de notre travail. Dans cette section, nous explorerons les différents domaines susceptibles de bénéficier d'amélioration.
  
 # Axes d'amélioration
 ## Sécurité : 
@@ -31,17 +31,17 @@ Les données sensibles, telles que les identifiants, peuvent être interceptées
 
 Utiliser HTTPS. Assurer que toutes les communications entre le client et le serveur sont chiffrées pour protéger les données en transit.
 
-### Mécanismes de Sécurité Avancés
+### Mécanismes de Sécurité Avancée
 
 Problème actuel : la gestion des sessions et des accès peut ne pas être suffisamment sécurisée.
 
 * Risque :
 
-Les sessions utilisateur peuvent être vulnérables à des attaques telles que le vol de session.
+Les sessions utilisateurs peuvent être vulnérables à des attaques telles que le vol de session.
 
 * Amélioration :
 
-Utiliser des tokens JWT. Implémenter des tokens JWT (JSON Web Tokens) pour la gestion des sessions et des accès afin d'assurer une meilleure sécurité et une gestion efficace des permissions.
+Utiliser des tokens JWT (JSON Web Tokens). Implémenter des tokens JWT pour la gestion des sessions et des accès afin d'assurer une meilleure sécurité et une gestion efficace des permissions.
 
 ### Validation des données entrantes
 
@@ -114,4 +114,4 @@ L'utilisation directe de la clé Firebase dans le code expose le projet à des r
 Remplacer l'utilisation de la clé Firebase par des mécanismes d'authentification plus sécurisés, comme l'utilisation de Firebase Authentication avec des règles de sécurité Firestore bien définies. Cela garantit que seules les requêtes authentifiées et autorisées peuvent ajouter ou modifier des données dans la base de données.
 
 # Conclusion
-En mettant en œuvre ces bonnes pratiques, permettra d’améliorer significativement la sécurité et la maintenabilité du projet VELUQAC, assurant ainsi sa robustesse, sa facilité d’évolution et sa fiabilité sur le long terme. 
+la mise en œuvre de ces bonnes pratiques permettra d’améliorer significativement la sécurité et la maintenabilité du projet VELUQAC, assurant ainsi sa robustesse, sa facilité d’évolution et sa fiabilité sur le long terme. 
