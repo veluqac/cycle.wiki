@@ -6,8 +6,8 @@
 * dist/ajout_donnees.html : Page pour ajouter un fichier à la base de données
 * dist/la_boutique.html : Page pour acheter des images grâce au point gagné en utilisant le vélo.
 * dist/ma_collection.html : Page pour afficher sa collection d’image.
-* dist/mon_energie.html : Page qui indique la quantité d’énergie qu’on a créé en utilisant le vélo.
-* dist/css: Répertoire pour les fichiers CSS utilisés pour le style les pages de l'application.
+* dist/mon_energie.html : Page indiquant la quantité d’énergie créé en utilisant le vélo.
+* dist/css: Répertoire pour les fichiers CSS utilisés pour le style des pages de l'application.
 
 # Frontend
 * firebase.json : Fichier de configuration Firebase pour le déploiement et l'hébergement.
