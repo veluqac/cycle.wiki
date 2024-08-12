@@ -3,7 +3,7 @@
 Cette page fournit des informations sur la consommation d'électricité des appareils. Les données sont enregistrées dans une base de données Firebase Firestore. Les images associées aux objets sont stockées dans le stockage de Firebase, et les liens vers ces images sont conservés dans la base de données pour permettre leur affichage sur la page Internet lors des requêtes faites à la base de données.
 
 
-### La base de données Firebase firestore
+### La base de données Firebase Firestore
 Pour ce projet, j'ai choisi d'utiliser FireBase pour stocker les données. Dans le cadre de cette page, nous avons besoin d'afficher le nom de l'appareil électronique, sa consommation d'énergie en kWh, la durée d'utilisation de l'objet que cela représente et son image. Cependant, l'image n'est pas stockée dans la base de données firestore firebase, mais seulement son lien.
 
 ![base de donnees firebase firestore](https://github.com/miel-uqac/cycle/blob/main/assets/Base_de_donn%C3%A9es_appareils.png)
