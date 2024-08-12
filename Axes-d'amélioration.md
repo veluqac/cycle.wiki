@@ -1,13 +1,14 @@
 # Introduction
-Dans le cadre de l'optimisation et du développement continu de notre projet, il est essentiel d'identifier et d'analyser les axes d'amélioration potentiels. Cette démarche permet non seulement de renforcer l'efficacité et la qualité de notre travail. Dans cette section, nous explorerons les différents domaines susceptibles de bénéficier d'améliorations. 
+Dans le cadre de l'optimisation et du développement continu de notre projet, il est essentiel d'identifier et d'analyser les axes d'amélioration potentiels. Cette démarche permet de renforcer l'efficacité et la qualité de notre travail. Dans cette section, nous explorerons les différents domaines susceptibles de bénéficier d'améliorations.
+ 
 # Axes d'amélioration
 ## Sécurité : 
 
-La sécurité des applications Web est essentielle pour protéger les données des utilisateurs et assurer la fiabilité du service. Voici quelques axes d'amélioration pour renforcer la sécurité du projet VELUQAC, notamment en ce qui concerne la vérification des identifiants.
+La sécurité des applications Web est essentielle pour protéger les données des utilisateurs et assurer la fiabilité du service. Voici quelques axes d'amélioration pour renforcer la sécurité de notre projet VELUQAC, notamment en ce qui concerne la vérification des identifiants.
 
-### Vérification Côté serveur
+### Vérification côté serveur
 
-Problème actuel : la vérification des identifiants (email et mot de passe) est effectuée uniquement avec du code JavaScript côté client.
+Problème actuel : la vérification des identifiants (courriel et mot de passe) est effectuée uniquement avec du code JavaScript côté client.
 
 * Risque :
 
@@ -17,6 +18,7 @@ Les validations de sécurité peuvent être contournées par des attaquants.
 * Amélioration :
 
 Vérifier les identifiants côté serveur. Utiliser des API sécurisées pour valider les identifiants sur le serveur, ce qui empêche les attaquants de contourner les validations en manipulant le code côté client.
+
 ### Utilisation de HTTPS
 
 Problème actuel : Les communications entre le client et le serveur peuvent ne pas être chiffrées.
@@ -28,6 +30,7 @@ Les données sensibles, telles que les identifiants, peuvent être interceptées
 * Amélioration :
 
 Utiliser HTTPS. Assurer que toutes les communications entre le client et le serveur sont chiffrées pour protéger les données en transit.
+
 ### Mécanismes de Sécurité Avancés
 
 Problème actuel : la gestion des sessions et des accès peut ne pas être suffisamment sécurisée.
@@ -39,6 +42,7 @@ Les sessions utilisateur peuvent être vulnérables à des attaques telles que l
 * Amélioration :
 
 Utiliser des tokens JWT. Implémenter des tokens JWT (JSON Web Tokens) pour la gestion des sessions et des accès afin d'assurer une meilleure sécurité et une gestion efficace des permissions.
+
 ### Validation des données entrantes
 
 Problème actuel : Les données peuvent ne pas être correctement validées avant d'être traitées par le serveur.
@@ -64,6 +68,7 @@ Risque accru de mauvaises implémentations et de bugs.
 * Amélioration :
 
 Créer une documentation complète. Inclure des explications sur la structure du projet, les dépendances, les instructions d'installation et de déploiement, ainsi que des commentaires dans le code pour expliquer les fonctions et les logiques complexes.
+
 ### Gestion des dépendances
 Problème actuel : Les dépendances peuvent ne pas être bien gérées ou mises à jour régulièrement.
 
@@ -75,6 +80,7 @@ Problèmes de sécurité liés à des dépendances vulnérables.
 
 Utiliser un gestionnaire de paquets comme npm. Assurer que toutes les dépendances sont listées dans un fichier de configuration (comme package.json).
 Mettre à jour régulièrement les dépendances.
+
 ### Tests automatisés
 Problème actuel : absence de tests automatisés pour vérifier le bon fonctionnement du code.
 
@@ -85,6 +91,7 @@ Temps accru pour les tests manuels.
 * Amélioration :
 
 Implémenter des tests automatisés. 
+
 ### Contrôle de version
 Problème actuel : Utilisation limitée ou non optimale d'un système de contrôle de version.
 
@@ -92,6 +99,7 @@ Problème actuel : Utilisation limitée ou non optimale d'un système de contrô
 
 Risque de perte de code ou de modifications non documentées.
 Difficulté à collaborer efficacement avec d'autres développeurs.
+
 * Amélioration :
 
 Utiliser un système de contrôle de version comme Git. Assurer des pratiques de branchement claires (comme Git Flow) et des commits fréquents avec des messages descriptifs.
