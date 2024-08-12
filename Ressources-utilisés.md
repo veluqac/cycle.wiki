@@ -39,7 +39,7 @@
 
 [Tableau de consommation des appareils électroménagers](https://www.kelwatt.fr/guide/conso/appareils-electromenagers)
 
-# Ressource sur la sédentarité
+# Ressources sur la sédentarité
 [La sédentarité le coutsur le système de santé](https://ici.radio-canada.ca/nouvelle/1952515/sedentarite-cout-systeme-sante-etude-maladies)
 
 [La sédentarité](https://sante.journaldesfemmes.fr/fiches-sante-du-quotidien/2785109-sedentarite-definition-consequences-causes-travail-teletravail-france-cancer-inactivite/)
